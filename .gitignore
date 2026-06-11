@@ -1,0 +1,92 @@
+# =====================
+# Dependencies
+# =====================
+node_modules/
+**/node_modules/
+package-lock.json
+npm-debug.log*
+
+# =====================
+# Python & Virtual Environments
+# =====================
+venv/
+**/venv/
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =====================
+# Environment Files & Secrets (Defensive)
+# =====================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*
+**/.env
+**/.env.*
+secrets/
+**/secrets/
+*.key
+*.pem
+*.crt
+*.cert
+
+# =====================
+# Frontend & Build Folders
+# =====================
+dist/
+**/dist/
+dist-ssr/
+**/dist-ssr/
+build/
+**/build/
+.svelte-kit/
+.next/
+out/
+
+# =====================
+# Database & Vector DB Artifacts
+# =====================
+research_pilot.db
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.dump
+*.sqlite-journal
+data/chroma_db/
+data/uploads/
+**/data/chroma_db/
+**/data/uploads/
+**/chroma_db/
+**/uploads/
+
+# =====================
+# Logs
+# =====================
+*.log
+**/*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =====================
+# OS / System / Editors
+# =====================
+.DS_Store
+Thumbs.db
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
